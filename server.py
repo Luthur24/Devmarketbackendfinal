@@ -22,7 +22,7 @@ from functools import wraps
 # CREDENTIALS  (unchanged)
 # ─────────────────────────────────────────────────────────────────────────────
 
-DB_URL             = "postgres://avnadmin:AVNS_q_zR9FvhvJHJGbiL0zp@pg-235735e2-ub7499710-7253.j.aivencloud.com:11602/defaultdb?sslmode=require"
+DB_URL             ="postgresql://neondb_owner:npg_96uaFNzMpyPB@ep-jolly-salad-bhbu6pao-pooler.c-10.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
 JWT_SECRET         = "devmarket_jwt_secret_key_2024_multibillion"
 
 CLOUDINARY_CLOUD   = "ddusfl7pi"
